@@ -1,5 +1,6 @@
 // ---- Alt bilgi: topluluk, sosyal medya ve site bağlantıları ----
 import Link from "next/link";
+import Image from "next/image";
 import { ExternalLink } from "lucide-react";
 import styles from "./Footer.module.css";
 
@@ -23,7 +24,7 @@ const COMMUNITY = [
 // HSD ekosistemi bağlantıları (icon yoksa dış bağlantı ikonu gösterilir)
 const ECOSYSTEM = [
   { label: "HSD Türkiye LinkedIn", href: "https://tr.linkedin.com/company/hsdturkiye", icon: ICONS.linkedin },
-  { label: "Huawei Resmî Sitesi", href: "https://www.huawei.com/", icon: null },
+  { label: "HSD Türkiye Resmî Sitesi", href: "https://hsdturkiye.com/", icon: null },
 ];
 
 // Tek bir sosyal bağlantı satırı
@@ -52,7 +53,11 @@ export default function Footer() {
           {/* Platform tanıtımı */}
           <div className={styles.about}>
             <Link href="/" className={styles.logo}>
-              HSDCode<span className="gradient-text">+</span>
+              <span>
+                HSDCode<span className="gradient-text">+</span>
+              </span>
+              <span className={styles.divider} aria-hidden="true" />
+              <Image src="/images/hsd-logo.png" alt="HSD" width={1235} height={358} className="hsd-logo" />
             </Link>
             <p>
               Öğrenmeyi, üretmeyi ve teknoloji alanında bilgi paylaşımını destekleyen öğrenci odaklı bir

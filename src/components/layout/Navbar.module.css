@@ -8,7 +8,18 @@
   min-height: 72px; display: flex; align-items: center; justify-content: space-between;
   gap: var(--space-4); flex-wrap: wrap;
 }
-.logo { font-size: 1.6rem; font-weight: 800; letter-spacing: -1px; white-space: nowrap; }
+.logo {
+  display: inline-flex; align-items: center; gap: var(--space-3);
+  font-size: 1.6rem; font-weight: 800; letter-spacing: -1px; white-space: nowrap;
+}
+.logo :global(.hsd-logo) { height: 30px; width: auto; }
+.divider { width: 1px; height: 28px; background: var(--color-border); }
+/* dar telefonlarda logo biraz küçülür */
+@media (max-width: 479px) {
+  .logo { gap: var(--space-2); }
+  .logo :global(.hsd-logo) { height: 24px; }
+  .divider { height: 22px; }
+}
 
 /* mobilde menü kapalı, butonla açılır */
 .links { display: none; width: 100%; order: 4; flex-direction: column; padding-bottom: var(--space-2); }
