@@ -2,6 +2,7 @@
 // ---- Üst menü (sayfa kaydırılırken sabit kalır) ----
 import { useState } from "react";
 import Link from "next/link";
+import Image from "next/image";
 import { usePathname } from "next/navigation";
 import { Menu, X } from "lucide-react";
 import Button from "@/components/ui/Button";
@@ -33,7 +34,12 @@ export default function Navbar() {
     <header className={styles.header}>
       <nav className={`container ${styles.inner}`} aria-label="Ana menü">
         <Link href="/" className={styles.logo} onClick={() => setOpen(false)}>
-          HSDCode<span className="gradient-text">+</span>
+          <span>
+            HSDCode<span className="gradient-text">+</span>
+          </span>
+          {/* HSD logosu (beyaz; açık temada globals.css ile koyulaştırılır) */}
+          <span className={styles.divider} aria-hidden="true" />
+          <Image src="/images/hsd-logo.png" alt="HSD" width={1235} height={358} className="hsd-logo" priority />
         </Link>
 
         {/* Mobil menü butonu */}
