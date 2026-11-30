@@ -108,3 +108,6 @@ ul, ol { list-style: none; }
     animation-duration: 0.01ms !important;
   }
 }
+
+/* HSD logosu beyaz çizildi; açık temada okunması için siyaha çevrilir */
+[data-theme="light"] .hsd-logo { filter: invert(1); }
