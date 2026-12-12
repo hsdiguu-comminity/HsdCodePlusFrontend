@@ -37,7 +37,7 @@ export default function Navbar() {
           <span>
             HSDCode<span className="gradient-text">+</span>
           </span>
-          {/* HSD logosu (beyaz; açık temada globals.css ile koyulaştırılır) */}
+          {/* HSD logosu (public/images/hsd-logo.png) */}
           <span className={styles.divider} aria-hidden="true" />
           <Image src="/images/hsd-logo.png" alt="HSD" width={1235} height={358} className="hsd-logo" priority />
         </Link>
